@@ -3,7 +3,7 @@ package com.demo.upimesh.model;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
-//,
+
 @Entity
 @Table(name = "accounts")
 public class Account {

@@ -1,9 +1,0 @@
-[33m1e73249[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m 1
- .gitignore              |  0
- Account.java            | 62 [32m++++++++++++++++++++++++++++++++++++++++[m
- AppConfig.java          |  9 [32m++++++[m
- README.md               |  7 [32m+++++[m
- UpiMeshApplication.java | 14 [32m+++++++++[m
- application.properties  | 27 [32m++++++++++++++++++[m
- pom.xml                 | 76 [32m+++++++++++++++++++++++++++++++++++++++++++++++++[m
- 7 files changed, 195 insertions(+)

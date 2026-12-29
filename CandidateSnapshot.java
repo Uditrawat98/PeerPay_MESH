@@ -18,5 +18,5 @@ public record CandidateSnapshot(
 /**
  * Snapshot of a candidate next-hop device's non-sensitive radio/health metrics
  * captured at the exact moment a routing decision was made.
- * Never contains payment details, VPAs, amounts, PINs, or ciphertext.
- */
+ * Never contains payment details, VPAs, amounts,PINs, or ciphertext.
+ */ 

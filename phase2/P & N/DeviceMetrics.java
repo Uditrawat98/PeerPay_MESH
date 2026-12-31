@@ -8,6 +8,3 @@ public record DeviceMetrics(
         double averageLatencyMs,
         boolean available) {
 }
- {
-    
-}
